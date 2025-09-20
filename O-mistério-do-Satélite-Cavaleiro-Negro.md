@@ -1,0 +1,7 @@
+Há décadas, teóricos da conspiração e astrônomos amadores falam do “Satélite Cavaleiro Negro”, um suposto objeto extraterrestre em órbita da Terra. A história começou nos anos 1950, quando ecos estranhos de radar e objetos orbitais não identificados foram relatados tanto por americanos quanto por soviéticos. Mais tarde, fotos da NASA dos anos 1990 mostrando destroços escuros e irregulares intensificaram a especulação. A aleatoriedade de suas supostas aparições — como as apostas de cassino https://coolzino.com.pt/ ou o giro das slots — alimentou teorias que vão de sondas alienígenas a lixo espacial.
+
+A ciência oficial atribui as imagens a cobertores térmicos perdidos em missões, especialmente na STS-88 em 1998. Um relatório da NASA Orbital Debris de 2017 confirmou que tais fragmentos podem refletir a luz de formas incomuns, criando ilusões assustadoras. Ainda assim, para os crentes, coincidências entre avistamentos e sinais inexplicáveis são difíceis de ignorar.
+
+No Reddit, um tópico de 2021 com 65 mil comentários questionava se o Cavaleiro Negro era “apenas lixo ou o satélite alienígena mais antigo”. Um usuário escreveu: “Mesmo que seja uma lona, é a lona que lançou mil conspirações.” Vídeos no YouTube sobre o tema acumulam milhões de visualizações, misturando imagens granuladas da NASA com narrativas sobre civilizações ocultas.
+
+O Cavaleiro Negro permanece vivo não pela prova, mas porque encarna o mistério cósmico. Artefato alienígena ou detrito mal interpretado, mostra como a mente humana transforma sombras em segredos.
